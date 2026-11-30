@@ -1,0 +1,10 @@
+Toyota Camry 28500
+Honda Civic 25000
+Ford Mustang 35000
+Chevrolet Malibu 26000
+Nissan Altima 27500
+Hyundai Sonata 29000
+Kia Forte 22000
+BMW 330i 45000
+Audi A4 43000
+Tesla Model3 40000
